@@ -140,7 +140,12 @@ function Cart() {
                     <span style={{
                       color: "#ff8800",
                       fontWeight: "bold",
-                      padding: "0 7px",
+                      minWidth: "32px",
+                      height: "32px",
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      fontSize: "16px"
                     }}>
                       {item.quantity}
                     </span>

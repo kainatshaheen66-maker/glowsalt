@@ -1520,14 +1520,18 @@ img {
 }
 
 /* =========================
-   QTY BOX (FIXED PERFECT CENTER)
-========================= */
-
-/* =========================
    QTY BOX
 ========================= */
 
 /* QTY CONTAINER */
+
+.qty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
 .qty-box {
   display: flex;
   align-items: center;
@@ -1623,20 +1627,6 @@ img {
 .detail-card button:last-child:hover {
   background: #ff8800;
   color: white;
-}
-
-/* =========================
-   TOAST
-========================= */
-
-.toast {
-  margin-top: 15px;
-  background: linear-gradient(135deg, #00c6ff, #0072ff);
-  color: white;
-  padding: 10px;
-  border-radius: 10px;
-  font-weight: bold;
-  animation: fadeInOut 1.5s ease;
 }
 
 /* =========================
